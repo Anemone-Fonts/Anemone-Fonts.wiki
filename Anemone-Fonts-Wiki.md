@@ -1,10 +1,6 @@
-Welcome to the Anemone Fonts wiki!
-
-
 Below you will find an example of the proper folder structure
 
-    .
-    ├── Example_Anemone_Font
+    ┌── Example_Anemone_Font
     │   ├── DEBIAN
     │   │   └── control
     │   └── Library
@@ -14,3 +10,4 @@ Below you will find an example of the proper folder structure
     │               │   └── Font_Files_Go_Here
     │               └── Info.plist
     └── README.md
+
