@@ -1,3 +1,7 @@
+##Anemone Fonts Wiki
+
+###Folder Structure
+
 Below you will find an example of the proper folder structure
 
 _folder structure for YourFont.theme_
@@ -21,4 +25,4 @@ _folder structure for YourFont.deb_
     │               ├── ANEMFontsOverride
     │               │   └── Font_Files_Go_Here
     │               └── Info.plist
-    └── README.md
+    └── 
