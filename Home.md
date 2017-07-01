@@ -1,6 +1,6 @@
-##Anemone Fonts Wiki
+## Anemone Fonts Wiki
 
-###Folder Structure
+### Folder Structure
 
 Below you will find an example of the proper folder structure
 
